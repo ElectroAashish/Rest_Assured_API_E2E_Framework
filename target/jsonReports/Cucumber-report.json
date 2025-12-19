@@ -1,0 +1,426 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-12-16T07:21:05.590Z",
+        "before": [
+          {
+            "result": {
+              "duration": 6765205600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "StepDefination.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 14,
+        "name": "Validated addPlaceApi google map API with successfull reposne",
+        "description": "",
+        "id": "google-map-api-s;validated-addplaceapi-google-map-api-with-successfull-reposne;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 8825900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "user gives addplacePayload with \"Yadav\" , \"Dhanera, Deri\" , \"Hindi\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Yadav\"",
+                  "offset": 32
+                },
+                {
+                  "val": "\"Dhanera, Deri\"",
+                  "offset": 42
+                },
+                {
+                  "val": "\"Hindi\"",
+                  "offset": 60
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_gives_payload_with(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 106772300,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "user hits \"addPlaceApi\" with \"POST\" http request method",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"addPlaceApi\"",
+                  "offset": 10
+                },
+                {
+                  "val": "\"POST\"",
+                  "offset": 29
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_hits_with_http_request(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1466000,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "user verify success response with status code \"200\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"200\"",
+                  "offset": 46
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_success_response_with_status_code(java.lang.String)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 23147600,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "user verify \"status\" value in response body is \"OK\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"status\"",
+                  "offset": 12
+                },
+                {
+                  "val": "\"OK\"",
+                  "offset": 47
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_value_in_response_body_is(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 33809400,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "user verify \"scope\" value in response body is \"APP\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"scope\"",
+                  "offset": 12
+                },
+                {
+                  "val": "\"APP\"",
+                  "offset": 46
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_value_in_response_body_is(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1675258200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "user verify place_id created to \"Yadav\" using \"getPlaceApi\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Yadav\"",
+                  "offset": 32
+                },
+                {
+                  "val": "\"getPlaceApi\"",
+                  "offset": 46
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_place_id_created_to_using(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@addPlaceApi"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-16T07:21:14.308Z",
+        "before": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "match": {
+              "location": "StepDefination.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 15,
+        "name": "Validated addPlaceApi google map API with successfull reposne",
+        "description": "",
+        "id": "google-map-api-s;validated-addplaceapi-google-map-api-with-successfull-reposne;;3",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "user gives addplacePayload with \"Aashish\" , \"Dhanera\" , \"English\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Aashish\"",
+                  "offset": 32
+                },
+                {
+                  "val": "\"Dhanera\"",
+                  "offset": 44
+                },
+                {
+                  "val": "\"English\"",
+                  "offset": 56
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_gives_payload_with(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 87403900,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "user hits \"addPlaceApi\" with \"POST\" http request method",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"addPlaceApi\"",
+                  "offset": 10
+                },
+                {
+                  "val": "\"POST\"",
+                  "offset": 29
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_hits_with_http_request(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "user verify success response with status code \"200\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"200\"",
+                  "offset": 46
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_success_response_with_status_code(java.lang.String)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 11689700,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "user verify \"status\" value in response body is \"OK\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"status\"",
+                  "offset": 12
+                },
+                {
+                  "val": "\"OK\"",
+                  "offset": 47
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_value_in_response_body_is(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 16247200,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "user verify \"scope\" value in response body is \"APP\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"scope\"",
+                  "offset": 12
+                },
+                {
+                  "val": "\"APP\"",
+                  "offset": 46
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_value_in_response_body_is(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1712080300,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "user verify place_id created to \"Aashish\" using \"getPlaceApi\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Aashish\"",
+                  "offset": 32
+                },
+                {
+                  "val": "\"getPlaceApi\"",
+                  "offset": 48
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_place_id_created_to_using(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@addPlaceApi"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-16T07:21:16.140Z",
+        "before": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "match": {
+              "location": "StepDefination.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 17,
+        "name": "User verify deletePlaceApi google map API with successfull reposne",
+        "description": "",
+        "id": "google-map-api-s;user-verify-deleteplaceapi-google-map-api-with-successfull-reposne",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 19,
+            "name": "user gives deletePlacePayload",
+            "match": {
+              "location": "StepDefination.StepDefination.user_gives_delete_place_payload()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2641758200,
+              "status": "passed"
+            },
+            "line": 20,
+            "name": "user hits \"deletePlaceApi\" with \"DELETE\" http request method",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"deletePlaceApi\"",
+                  "offset": 10
+                },
+                {
+                  "val": "\"DELETE\"",
+                  "offset": 32
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_hits_with_http_request(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "user verify success response with status code \"200\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"200\"",
+                  "offset": 46
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_success_response_with_status_code(java.lang.String)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 17893200,
+              "status": "passed"
+            },
+            "line": 22,
+            "name": "user verify \"status\" value in response body is \"OK\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"status\"",
+                  "offset": 12
+                },
+                {
+                  "val": "\"OK\"",
+                  "offset": 47
+                }
+              ],
+              "location": "StepDefination.StepDefination.user_verify_value_in_response_body_is(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@deletePlaceApi"
+          }
+        ]
+      }
+    ],
+    "name": "Google Map API\u0027s",
+    "description": "",
+    "id": "google-map-api-s",
+    "keyword": "Feature",
+    "uri": "file:src/test/java/FeatureFile/Google_Map_AddPlaceAPI.feature",
+    "tags": []
+  }
+]
